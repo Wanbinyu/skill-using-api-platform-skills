@@ -1,0 +1,17 @@
+{
+  "name": "using-api-platform-skills",
+  "version": "0.1.0",
+  "description": "Route API work to the right API Platform skill. Use when the user mentions APIs, OpenAPI, versioning, breaking changes, deprecation, webhooks, idempotency, contract tests, ship-check, or is unsure ...",
+  "author": {
+    "name": "Wanbinyu",
+    "url": "https://github.com/Wanbinyu"
+  },
+  "homepage": "https://github.com/Wanbinyu/skill-using-api-platform-skills",
+  "repository": "https://github.com/Wanbinyu/skill-using-api-platform-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "using-api-platform-skills"
+  ]
+}
